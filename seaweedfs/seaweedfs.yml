@@ -10,6 +10,10 @@ spec:
     replicas: 1
     volumeSizeLimitMB: 1024
     metricsPort: 9324
+    persistence:
+      enabled: true
+      existingClaim: seaweedfs-master
+      mountPath: /data
 
   volume:
     replicas: 1
