@@ -32,7 +32,7 @@ spec:
                 - name: GF_RENDERING_RENDERER_TOKEN
                   valueFrom:
                     secretKeyRef:
-                      name: grafana-renderer-token
+                      name: grafana-renderer-auth-token
                       key: token
             - name: image-renderer
               image: grafana/grafana-image-renderer:latest@sha256:7ec15ea713a82d0cc16aaf1575b5416a6f8b178f475f4d1685e3322a5ce3fae3
@@ -40,7 +40,7 @@ spec:
                 - name: AUTH_TOKEN
                   valueFrom:
                     secretKeyRef:
-                      name: grafana-renderer-token
+                      name: grafana-renderer-auth-token
                       key: token
                 - name: BROWSER_READINESS_TIMEOUT
                   value: "120s"
