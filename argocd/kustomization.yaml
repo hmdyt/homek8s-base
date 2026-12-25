@@ -4,4 +4,4 @@ kind: Kustomization
 # 上流の kustomize ディレクトリをそのまま base にし、こちらの差分だけを patches/ に書く。
 # 版を上げるときは下の ?ref= を変える。
 resources:
-  - https://github.com/argoproj/argo-cd//manifests/cluster-install?ref=v3.5.13
+  - https://github.com/argoproj/argo-cd//manifests/cluster-install?ref=v3.6.7
